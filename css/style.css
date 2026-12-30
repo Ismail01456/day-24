@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-color: white;
+}
+
+h1{
+    color: black;
+}
+
+.highlight{
+    color: teal;
+    background-color: lightyellow;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+img{
+    margin-top: 10px;
+}
